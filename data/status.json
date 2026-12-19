@@ -1,22 +1,22 @@
 {
  "last_change_count": 0,
- "last_checked": "2026-12-19T16:55:55+00:00",
+ "last_checked": "2026-12-19T20:12:03+00:00",
  "ok": true,
  "sources": {
   "early_voting": {
    "error": null,
    "first_logged": "2026-10-27T18:29:06+00:00",
    "last_failure": "2026-12-19T11:54:39+00:00",
-   "last_success": "2026-12-19T16:55:55+00:00",
+   "last_success": "2026-12-19T20:12:03+00:00",
    "ok": true,
-   "sha256": "b83279f62815a5c0bfffa3e403ed9cb90a083362772a4619eefb6dffbaf7801d",
+   "sha256": "f24f1bb1c3bbaf20f2f6bb279286e2b155eb678c31153e5b4ffe7603fafc8dee",
    "site_count": 194,
    "url": "https://www.elections.alaska.gov/avo/"
   },
   "election_day": {
    "error": null,
    "first_logged": "2026-10-27T18:29:06+00:00",
-   "last_success": "2026-12-19T16:55:55+00:00",
+   "last_success": "2026-12-19T20:12:03+00:00",
    "ok": true,
    "sha256": "37bcc8cf19cd2c49a985d233f96f54ec7b6f34028840c743a612db1d6f83fe09",
    "site_count": 402,
